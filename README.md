@@ -1,35 +1,7 @@
-### ErpGenEx — HR (`omnexa_hr`)
+# omnexa_hr
 
-HR management free core app.
+Frappe/ERPGenex application.
 
-License model: Included in the free core package (no extra app-level license gate).
+**Documentation:** [`Docs/archive/apps/omnexa_hr/`](../../Docs/archive/apps/omnexa_hr/)
 
-### Installation
-
-You can install this app using the [bench](https://github.com/frappe/bench) CLI:
-
-```bash
-cd $PATH_TO_YOUR_BENCH
-bench get-app $URL_OF_THIS_REPO --branch develop
-bench install-app omnexa_hr
-```
-
-### Contributing
-
-This app uses `pre-commit` for code formatting and linting. Please [install pre-commit](https://pre-commit.com/#installation) and enable it for this repository:
-
-```bash
-cd apps/omnexa_hr
-pre-commit install
-```
-
-Pre-commit is configured to use the following tools for checking and formatting your code:
-
-- ruff
-- eslint
-- prettier
-- pyupgrade
-
-### License
-
-mit
+Server docs vault: [`Docs/README.md`](../../Docs/README.md)
