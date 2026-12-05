@@ -28,7 +28,7 @@
  "doctype": "Workspace",
  "for_user": "",
  "hide_custom": 0,
- "icon": "users",
+ "icon": "hr",
  "idx": 0,
  "is_hidden": 0,
  "label": "HR",
@@ -439,117 +439,9 @@
    "link_type": "DocType",
    "onboard": 0,
    "type": "Link"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "\ud83d\udcc8 Reports (auto)",
-   "link_count": 0,
-   "link_type": "DocType",
-   "onboard": 0,
-   "type": "Card Break"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 1,
-   "label": "HR Attendance Register",
-   "link_count": 0,
-   "link_to": "HR Attendance Register",
-   "link_type": "Report",
-   "onboard": 0,
-   "report_ref_doctype": "HR Attendance",
-   "type": "Link"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 1,
-   "label": "HR Biometric Device Register",
-   "link_count": 0,
-   "link_to": "HR Biometric Device Register",
-   "link_type": "Report",
-   "onboard": 0,
-   "report_ref_doctype": "HR Biometric Device",
-   "type": "Link"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 1,
-   "label": "HR Biometric Punch Log Register",
-   "link_count": 0,
-   "link_to": "HR Biometric Punch Log Register",
-   "link_type": "Report",
-   "onboard": 0,
-   "report_ref_doctype": "HR Biometric Punch Log",
-   "type": "Link"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 1,
-   "label": "HR Department Register",
-   "link_count": 0,
-   "link_to": "HR Department Register",
-   "link_type": "Report",
-   "onboard": 0,
-   "report_ref_doctype": "HR Department",
-   "type": "Link"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 1,
-   "label": "HR Employee Appraisal Register",
-   "link_count": 0,
-   "link_to": "HR Employee Appraisal Register",
-   "link_type": "Report",
-   "onboard": 0,
-   "report_ref_doctype": "HR Employee Appraisal",
-   "type": "Link"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 1,
-   "label": "HR Monthly Attendance Rate",
-   "link_count": 0,
-   "link_to": "HR Monthly Attendance Rate",
-   "link_type": "Report",
-   "onboard": 0,
-   "report_ref_doctype": "HR Attendance",
-   "type": "Link"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 1,
-   "label": "HR Payroll Statutory Deductions Register",
-   "link_count": 0,
-   "link_to": "HR Payroll Statutory Deductions Register",
-   "link_type": "Report",
-   "onboard": 0,
-   "report_ref_doctype": "HR Payroll Entry",
-   "type": "Link"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 1,
-   "label": "HR Payroll Summary",
-   "link_count": 0,
-   "link_to": "HR Payroll Summary",
-   "link_type": "Report",
-   "onboard": 0,
-   "report_ref_doctype": "HR Payroll Entry",
-   "type": "Link"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 1,
-   "label": "HR Salary Slip Register",
-   "link_count": 0,
-   "link_to": "HR Salary Slip Register",
-   "link_type": "Report",
-   "onboard": 0,
-   "report_ref_doctype": "HR Salary Slip",
-   "type": "Link"
   }
  ],
- "modified": "2026-12-04 23:21:20.989920",
+ "modified": "2026-12-05 20:40:04.069325",
  "modified_by": "Administrator",
  "module": "Omnexa Hr",
  "name": "HR",
@@ -604,11 +496,11 @@
   }
  ],
  "owner": "Administrator",
- "parent_page": "Core & Infrastructure",
+ "parent_page": "Human Resources",
  "public": 1,
  "quick_lists": [],
  "roles": [],
- "sequence_id": 2.05,
+ "sequence_id": 10.01,
  "shortcuts": [
   {
    "color": "Blue",
