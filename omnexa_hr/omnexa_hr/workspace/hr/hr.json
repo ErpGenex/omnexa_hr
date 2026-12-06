@@ -1,24 +1,24 @@
 {
  "charts": [
   {
-   "chart_name": "HR \u00b7 HR Attendance Trend",
-   "label": "HR \u00b7 HR Attendance Trend"
+   "chart_name": "HR · HR Attendance Trend",
+   "label": "HR · HR Attendance Trend"
   },
   {
-   "chart_name": "HR \u00b7 HR Expense Claim Trend",
-   "label": "HR \u00b7 HR Expense Claim Trend"
+   "chart_name": "HR · HR Expense Claim Trend",
+   "label": "HR · HR Expense Claim Trend"
   },
   {
-   "chart_name": "HR \u00b7 HR Leave Application Trend",
-   "label": "HR \u00b7 HR Leave Application Trend"
+   "chart_name": "HR · HR Leave Application Trend",
+   "label": "HR · HR Leave Application Trend"
   },
   {
-   "chart_name": "HR \u00b7 HR Recruitment Request Trend",
-   "label": "HR \u00b7 HR Recruitment Request Trend"
+   "chart_name": "HR · HR Recruitment Request Trend",
+   "label": "HR · HR Recruitment Request Trend"
   },
   {
-   "chart_name": "HR \u00b7 HR Attendance Vol",
-   "label": "HR \u00b7 HR Attendance Vol"
+   "chart_name": "HR · HR Attendance Vol",
+   "label": "HR · HR Attendance Vol"
   }
  ],
  "content": "[{\"id\":\"erpgenex-onboarding\",\"type\":\"onboarding\",\"data\":{\"onboarding_name\":\"ERPGENEX \\u2014 HR\",\"col\":12}},{\"id\":\"hr-title\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>HR</b></span>\",\"col\":12}},{\"id\":\"hr-sec-0\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>\\ud83d\\udcca Dashboards</b></span>\",\"col\":12}},{\"id\":\"hr-lnk-0\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Executive Dashboard\",\"col\":4}},{\"id\":\"hr-lnk-1\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Analytics Dashboard\",\"col\":4}},{\"id\":\"hr-lnk-2\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Employee Self-Service\",\"col\":4}},{\"id\":\"hr-lnk-3\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Operations Desk\",\"col\":4}},{\"id\":\"hr-sp-1\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"hr-sec-1\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>\\ud83d\\udc65 Workforce</b></span>\",\"col\":12}},{\"id\":\"hr-lnk-4\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Employee Directory\",\"col\":4}},{\"id\":\"hr-lnk-5\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Employee\",\"col\":4}},{\"id\":\"hr-lnk-6\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Department\",\"col\":4}},{\"id\":\"hr-lnk-7\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Shift Type\",\"col\":4}},{\"id\":\"hr-sp-2\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"hr-sec-2\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>\\ud83c\\udfaf Talent Acquisition</b></span>\",\"col\":12}},{\"id\":\"hr-lnk-8\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Recruitment Request\",\"col\":4}},{\"id\":\"hr-lnk-9\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Job Applicant\",\"col\":4}},{\"id\":\"hr-lnk-10\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Interview\",\"col\":4}},{\"id\":\"hr-sp-3\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"hr-sec-3\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>\\u23f1 Attendance & Biometric</b></span>\",\"col\":12}},{\"id\":\"hr-lnk-11\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Attendance\",\"col\":4}},{\"id\":\"hr-lnk-12\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Biometric Device\",\"col\":4}},{\"id\":\"hr-lnk-13\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Punch Log\",\"col\":4}},{\"id\":\"hr-sp-4\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"hr-sec-4\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>\\ud83c\\udfd6 Leave</b></span>\",\"col\":12}},{\"id\":\"hr-lnk-14\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Leave Type\",\"col\":4}},{\"id\":\"hr-lnk-15\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Leave Balance\",\"col\":4}},{\"id\":\"hr-lnk-16\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Leave Application\",\"col\":4}},{\"id\":\"hr-sp-5\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"hr-sec-5\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>\\ud83d\\udcda Learning & Performance</b></span>\",\"col\":12}},{\"id\":\"hr-lnk-17\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Training Record\",\"col\":4}},{\"id\":\"hr-lnk-18\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Employee Appraisal\",\"col\":4}},{\"id\":\"hr-sp-6\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"hr-sec-6\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>\\ud83d\\udcb0 Payroll & Benefits</b></span>\",\"col\":12}},{\"id\":\"hr-lnk-19\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Payroll Run\",\"col\":4}},{\"id\":\"hr-lnk-20\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Salary Slip\",\"col\":4}},{\"id\":\"hr-lnk-21\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Payroll Entry\",\"col\":4}},{\"id\":\"hr-lnk-22\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Salary Advance\",\"col\":4}},{\"id\":\"hr-lnk-23\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"End of Service\",\"col\":4}},{\"id\":\"hr-sp-7\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"hr-sec-7\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>\\ud83d\\udcc8 Reports</b></span>\",\"col\":12}},{\"id\":\"hr-lnk-24\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Headcount\",\"col\":4}},{\"id\":\"hr-lnk-25\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Attendance Summary\",\"col\":4}},{\"id\":\"hr-lnk-26\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Leave Summary\",\"col\":4}},{\"id\":\"hr-lnk-27\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Payroll Register\",\"col\":4}},{\"id\":\"hr-lnk-28\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Recruitment Pipeline\",\"col\":4}},{\"id\":\"hr-lnk-29\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Training Summary\",\"col\":4}},{\"id\":\"hr-sp-8\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"hr-sec-8\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>\\u2699 Setup</b></span>\",\"col\":12}},{\"id\":\"hr-lnk-30\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"HR Settings\",\"col\":4}},{\"id\":\"hr-lnk-31\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Payroll Settings\",\"col\":4}},{\"id\":\"hr-kpi-sp\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"hr-kpi-h\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>\\ud83d\\udcca KPIs</b></span>\",\"col\":12}},{\"id\":\"hr-nc-0\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Employees\",\"col\":4}},{\"id\":\"hr-nc-1\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Attendance Rows\",\"col\":4}},{\"id\":\"hr-nc-2\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Expense Claims\",\"col\":4}},{\"id\":\"hr-nc-3\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Leave Applications\",\"col\":4}},{\"id\":\"hr-nc-4\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Appraisals\",\"col\":4}},{\"id\":\"hr-nc-5\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Recruitment Requests\",\"col\":4}},{\"id\":\"hr-nc-6\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Interviews\",\"col\":4}},{\"id\":\"hr-nc-7\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Payroll Batches\",\"col\":4}},{\"id\":\"hr-nc-8\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Training Records\",\"col\":4}},{\"id\":\"hr-nc-9\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"HR Biometric Device\",\"col\":4}},{\"id\":\"hr-nc-10\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"HR Biometric Punch Log\",\"col\":4}},{\"id\":\"hr-nc-11\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"HR Department\",\"col\":4}},{\"id\":\"hr-ch-sp\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"hr-ch-h\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>\\ud83d\\udcc8 Charts</b></span>\",\"col\":12}},{\"id\":\"hr-ch-0\",\"type\":\"chart\",\"data\":{\"chart_name\":\"HR \\u00b7 HR Attendance Trend\",\"col\":4}},{\"id\":\"hr-ch-1\",\"type\":\"chart\",\"data\":{\"chart_name\":\"HR \\u00b7 HR Expense Claim Trend\",\"col\":4}},{\"id\":\"hr-ch-2\",\"type\":\"chart\",\"data\":{\"chart_name\":\"HR \\u00b7 HR Leave Application Trend\",\"col\":4}},{\"id\":\"hr-ch-3\",\"type\":\"chart\",\"data\":{\"chart_name\":\"HR \\u00b7 HR Recruitment Request Trend\",\"col\":4}},{\"id\":\"hr-ch-4\",\"type\":\"chart\",\"data\":{\"chart_name\":\"HR \\u00b7 HR Attendance Vol\",\"col\":4}}]",
@@ -28,7 +28,7 @@
  "doctype": "Workspace",
  "for_user": "",
  "hide_custom": 0,
- "icon": "hr",
+ "icon": "users",
  "idx": 0,
  "is_hidden": 0,
  "label": "HR",
@@ -36,7 +36,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "\ud83d\udcca Dashboards",
+   "label": "📊 Dashboards",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -85,7 +85,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "\ud83d\udc65 Workforce",
+   "label": "👥 Workforce",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -134,7 +134,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "\ud83c\udfaf Talent Acquisition",
+   "label": "🎯 Talent Acquisition",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -173,7 +173,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "\u23f1 Attendance & Biometric",
+   "label": "⏱ Attendance & Biometric",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -212,7 +212,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "\ud83c\udfd6 Leave",
+   "label": "🏖 Leave",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -251,7 +251,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "\ud83d\udcda Learning & Performance",
+   "label": "📚 Learning & Performance",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -280,7 +280,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "\ud83d\udcb0 Payroll & Benefits",
+   "label": "💰 Payroll & Benefits",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -339,7 +339,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "\ud83d\udcc8 Reports",
+   "label": "📈 Reports",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -414,7 +414,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "\u2699 Setup",
+   "label": "⚙ Setup",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -496,11 +496,11 @@
   }
  ],
  "owner": "Administrator",
- "parent_page": "Human Resources",
+ "parent_page": "",
  "public": 1,
  "quick_lists": [],
  "roles": [],
- "sequence_id": 10.01,
+ "sequence_id": 7.0,
  "shortcuts": [
   {
    "color": "Blue",
