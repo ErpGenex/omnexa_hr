@@ -59,13 +59,20 @@
    "in_list_view": 1,
    "label": "Company",
    "options": "Company",
-   "reqd": 1
+   "reqd": 1,
+   "hidden": 1,
+   "read_only": 1,
+   "in_standard_filter": 0
   },
   {
    "fieldname": "branch",
    "fieldtype": "Link",
    "label": "Branch",
-   "options": "Branch"
+   "options": "Branch",
+   "in_list_view": 1,
+   "hidden": 1,
+   "read_only": 1,
+   "in_standard_filter": 0
   },
   {
    "fieldname": "cost_center",
@@ -94,7 +101,8 @@
    "fieldname": "posting_date",
    "fieldtype": "Date",
    "label": "GL posting date",
-   "reqd": 1
+   "reqd": 1,
+   "in_list_view": 1
   },
   {
    "fieldname": "column_break_r1",

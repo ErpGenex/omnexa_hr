@@ -85,7 +85,8 @@
    "fieldtype": "Select",
    "label": "Status",
    "options": "Scheduled\nCompleted\nCancelled",
-   "default": "Scheduled"
+   "default": "Scheduled",
+   "in_list_view": 1
   },
   {
    "fieldname": "evaluation_section",

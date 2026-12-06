@@ -62,7 +62,11 @@
    "fieldtype": "Link",
    "label": "Company",
    "options": "Company",
-   "reqd": 1
+   "reqd": 1,
+   "in_list_view": 1,
+   "hidden": 1,
+   "read_only": 1,
+   "in_standard_filter": 0
   },
   {
    "fieldname": "training_title",
@@ -120,7 +124,8 @@
    "fieldtype": "Select",
    "label": "Status",
    "options": "Planned\nIn Progress\nCompleted\nCancelled",
-   "default": "Planned"
+   "default": "Planned",
+   "in_list_view": 1
   },
   {
    "fieldname": "owner_user",
