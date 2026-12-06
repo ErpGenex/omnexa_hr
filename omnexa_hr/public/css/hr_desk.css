@@ -121,8 +121,8 @@ body.egx-page-hr-customer-portal .page-head {
 }
 
 .egx-dash-action-icon--blue { background: #eff6ff; }
-.egx-dash-action-icon--purple { background: #f5f3ff; }
-.egx-dash-action-icon--orange { background: #fff7ed; }
+.egx-dash-action-icon--purple { background: #e6f0ff; }
+.egx-dash-action-icon--orange { background: #fdf3e3; }
 .egx-dash-action-icon--green { background: #f0fdf4; }
 
 .egx-dash-announce-list {
@@ -175,7 +175,7 @@ body.egx-page-hr-customer-portal .page-head {
 .egx-kpi__delta--negative { color: var(--egx-danger); }
 .egx-kpi__delta--neutral { color: var(--egx-muted); }
 
-.egx-kpi--purple .egx-kpi__value { color: #7c3aed; }
+.egx-kpi--purple .egx-kpi__value { color: #1769d2; }
 .egx-kpi--blue .egx-kpi__value { color: var(--egx-primary); }
 .egx-kpi--danger .egx-kpi__value { color: var(--egx-danger); }
 
