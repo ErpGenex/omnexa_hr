@@ -15,7 +15,7 @@ add_to_apps_screen = [
 		"name": "omnexa_hr",
 		"logo": "/assets/omnexa_hr/logo.png",
 		"title": "HR",
-		"route": "/app/hr-workcenter",
+		"route": "/app/hr",
 		"has_permission": "omnexa_hr.omnexa_hr.api.permission.has_app_permission",
 	}
 ]

@@ -192,7 +192,7 @@ def _portal_context(role_key: str) -> dict:
 		"logo_url": get_logo_url("omnexa_hr"),
 		"brand_name_en": "Omnexa HR",
 		"brand_name_ar": "Omnexa HR — الموارد البشرية",
-		"workcenter_route": "/app/hr-workcenter",
+		"workcenter_route": "/app/hr",
 		"grouped_portals": groups,
 		"sibling_portals": sibling_portals,
 		"menu_sections": menu_sections,
