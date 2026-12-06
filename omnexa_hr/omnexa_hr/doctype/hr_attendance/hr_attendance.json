@@ -1,180 +1,229 @@
 {
-	"actions": [],
-	"allow_rename": 1,
-	"autoname": "hash",
-	"creation": "2026-04-14 23:30:00",
-	"doctype": "DocType",
-	"engine": "InnoDB",
-	"field_order": [
-		"tab_break_overview",
-		"employee",
-		"employee_name",
-		"company",
-		"branch",
-		"tab_break_1",
-		"attendance_section",
-		"attendance_date",
-		"status",
-		"column_break_omnexa_1",
-		"check_in",
-		"check_out",
-		"working_hours",
-		"tab_break_2",
-		"compliance_section",
-		"attendance_source",
-		"notes",
-		"owner_user"
-	],
-	"fields": [
-		{
-			"fieldname": "tab_break_overview",
-			"fieldtype": "Tab Break",
-			"label": "Overview"
-		},
-		{
-			"fieldname": "tab_break_1",
-			"fieldtype": "Tab Break",
-			"label": "Details"
-		},
-		{
-			"fieldname": "tab_break_2",
-			"fieldtype": "Tab Break",
-			"label": "Further"
-		},
-		{
-			"fieldname": "employee",
-			"fieldtype": "Link",
-			"label": "Employee",
-			"options": "Employee",
-			"reqd": 1
-		},
-		{
-			"fieldname": "employee_name",
-			"fieldtype": "Data",
-			"label": "Employee Name",
-			"read_only": 1,
-			"fetch_from": "employee.employee_name"
-		},
-		{
-			"fieldname": "company",
-			"fieldtype": "Link",
-			"in_list_view": 1,
-			"label": "Company",
-			"options": "Company",
-			"reqd": 1
-		},
-		{
-			"fieldname": "branch",
-			"fieldtype": "Link",
-			"in_list_view": 1,
-			"label": "Branch",
-			"options": "Branch"
-		},
-		{
-			"fieldname": "biometric_device",
-			"fieldtype": "Link",
-			"label": "Biometric Device",
-			"options": "HR Biometric Device",
-			"read_only": 1
-		},
-		{
-			"fieldname": "attendance_section",
-			"fieldtype": "Section Break",
-			"label": "Attendance Window"
-		},
-		{
-			"fieldname": "attendance_date",
-			"fieldtype": "Date",
-			"label": "Attendance Date",
-			"reqd": 1
-		},
-		{
-			"fieldname": "status",
-			"fieldtype": "Select",
-			"label": "Status",
-			"options": "Present\nAbsent\nRemote\nOn Leave",
-			"default": "Present",
-			"reqd": 1
-		},
-		{
-			"fieldname": "check_in",
-			"fieldtype": "Datetime",
-			"label": "Check In"
-		},
-		{
-			"fieldname": "check_out",
-			"fieldtype": "Datetime",
-			"label": "Check Out"
-		},
-		{
-			"fieldname": "working_hours",
-			"fieldtype": "Float",
-			"label": "Working Hours",
-			"read_only": 1
-		},
-		{
-			"fieldname": "compliance_section",
-			"fieldtype": "Section Break",
-			"label": "Compliance and Notes"
-		},
-		{
-			"fieldname": "attendance_source",
-			"fieldtype": "Select",
-			"label": "Attendance Source",
-			"options": "Manual\nBiometric\nMobile\nImport",
-			"default": "Manual"
-		},
-		{
-			"fieldname": "notes",
-			"fieldtype": "Small Text",
-			"label": "Notes"
-		},
-		{
-			"fieldname": "owner_user",
-			"fieldtype": "Link",
-			"label": "Owner",
-			"options": "User"
-		},
-		{
-			"fieldname": "column_break_omnexa_1",
-			"fieldtype": "Column Break"
-		}
-	],
-	"index_web_pages_for_search": 1,
-	"links": [],
-	"modified": "2026-05-07 12:00:00",
-	"modified_by": "Administrator",
-	"module": "Omnexa Hr",
-	"name": "HR Attendance",
-	"owner": "Administrator",
-	"permissions": [
-		{
-			"role": "System Manager",
-			"read": 1,
-			"write": 1,
-			"create": 1,
-			"delete": 1,
-			"report": 1,
-			"export": 1
-		},
-		{
-			"role": "Accounts Manager",
-			"read": 1,
-			"write": 1,
-			"create": 1,
-			"report": 1
-		},
-		{
-			"role": "Accounts User",
-			"read": 1,
-			"write": 1,
-			"create": 1,
-			"report": 1
-		}
-	],
-	"row_format": "Dynamic",
-	"sort_field": "modified",
-	"sort_order": "DESC",
-	"states": [],
-	"track_changes": 1
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "hash",
+ "creation": "2026-04-14 23:30:00",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "tab_break_overview",
+  "employee",
+  "employee_name",
+  "company",
+  "branch",
+  "tab_break_1",
+  "attendance_section",
+  "attendance_date",
+  "status",
+  "column_break_omnexa_1",
+  "check_in",
+  "check_out",
+  "working_hours",
+  "tab_break_2",
+  "compliance_section",
+  "attendance_source",
+  "notes",
+  "owner_user",
+  "biometric_device",
+  "attachments_section",
+  "supporting_attachment"
+ ],
+ "fields": [
+  {
+   "fieldname": "tab_break_overview",
+   "fieldtype": "Tab Break",
+   "label": "Overview"
+  },
+  {
+   "fieldname": "tab_break_1",
+   "fieldtype": "Tab Break",
+   "label": "Details"
+  },
+  {
+   "fieldname": "tab_break_2",
+   "fieldtype": "Tab Break",
+   "label": "Further"
+  },
+  {
+   "fieldname": "employee",
+   "fieldtype": "Link",
+   "label": "Employee",
+   "options": "Employee",
+   "reqd": 1
+  },
+  {
+   "fieldname": "employee_name",
+   "fieldtype": "Data",
+   "label": "Employee Name",
+   "read_only": 1,
+   "fetch_from": "employee.employee_name"
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Branch",
+   "options": "Branch"
+  },
+  {
+   "fieldname": "biometric_device",
+   "fieldtype": "Link",
+   "label": "Biometric Device",
+   "options": "HR Biometric Device",
+   "read_only": 1
+  },
+  {
+   "fieldname": "attendance_section",
+   "fieldtype": "Section Break",
+   "label": "Attendance Window"
+  },
+  {
+   "fieldname": "attendance_date",
+   "fieldtype": "Date",
+   "label": "Attendance Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Present\nAbsent\nRemote\nOn Leave",
+   "default": "Present",
+   "reqd": 1
+  },
+  {
+   "fieldname": "check_in",
+   "fieldtype": "Datetime",
+   "label": "Check In"
+  },
+  {
+   "fieldname": "check_out",
+   "fieldtype": "Datetime",
+   "label": "Check Out"
+  },
+  {
+   "fieldname": "working_hours",
+   "fieldtype": "Float",
+   "label": "Working Hours",
+   "read_only": 1
+  },
+  {
+   "fieldname": "compliance_section",
+   "fieldtype": "Section Break",
+   "label": "Compliance and Notes"
+  },
+  {
+   "fieldname": "attendance_source",
+   "fieldtype": "Select",
+   "label": "Attendance Source",
+   "options": "Manual\nBiometric\nMobile\nImport",
+   "default": "Manual"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "owner_user",
+   "fieldtype": "Link",
+   "label": "Owner",
+   "options": "User"
+  },
+  {
+   "fieldname": "column_break_omnexa_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "attachments_section",
+   "fieldtype": "Section Break",
+   "label": "Attachments",
+   "reqd": 0,
+   "read_only": 0,
+   "hidden": 0,
+   "columns": 0,
+   "in_list_view": 0,
+   "in_standard_filter": 0,
+   "in_preview": 0,
+   "allow_in_quick_entry": 0,
+   "print_hide": 0,
+   "report_hide": 0,
+   "translatable": 0,
+   "length": 0,
+   "non_negative": 0,
+   "unique": 0,
+   "bold": 0,
+   "fetch_if_empty": 0,
+   "collapsible": 0,
+   "permlevel": 0
+  },
+  {
+   "fieldname": "supporting_attachment",
+   "fieldtype": "Attach",
+   "label": "Supporting Attachment",
+   "reqd": 0,
+   "read_only": 0,
+   "hidden": 0,
+   "columns": 0,
+   "in_list_view": 0,
+   "in_standard_filter": 0,
+   "in_preview": 0,
+   "allow_in_quick_entry": 0,
+   "print_hide": 0,
+   "report_hide": 0,
+   "translatable": 0,
+   "length": 0,
+   "non_negative": 0,
+   "unique": 0,
+   "bold": 0,
+   "fetch_if_empty": 0,
+   "collapsible": 0,
+   "permlevel": 0
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-05-07 12:00:00",
+ "modified_by": "Administrator",
+ "module": "Omnexa Hr",
+ "name": "HR Attendance",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1
+  },
+  {
+   "role": "Accounts Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "report": 1
+  },
+  {
+   "role": "Accounts User",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "report": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
 }
