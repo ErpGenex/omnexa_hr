@@ -72,7 +72,7 @@ def _employee_scope_sql(doctype: str, employee_field: str = "employee", user: st
 		return "1=0"
 
 	table = frappe.utils.get_table_name(doctype, wrap_in_backticks=True)
-	return f"{table}.{employee_field} = {frappe.db.escape(employee)}"
+	return f"{table}.`{employee_field}` = {frappe.db.escape(employee)}"
 
 
 def hr_leave_application_query(user=None):
