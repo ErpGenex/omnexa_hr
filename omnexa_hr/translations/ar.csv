@@ -4,22 +4,23 @@ Accounts Manager,حسابات مدير
 Accounts Payable,الذمم الدائنة
 Accounts Receivable,الذمم المدينة
 Accounts User,حسابات مستخدم
-Accrual journal entry,Accrual journal entry
+Accrual journal entry,استحقاق قيد يومية قيد
 Actions,إجراءات
 Active,نشط
+Activity,النشاط
 Add Department,إضافة قسم
 Add Employee,إضافة الموظف
 Administrator,المسؤول
 Advance Amount,Advance Amount
 Advance Date,Advance Date
-Agency,Agency
+Agency,وكالة
 Agriculture,الزراعة
 AI & Intelligence,الذكاء الاصطناعي والتحليلات
 All,الكل
 All activities,كل الأنشطة
 All branches,كل الفروع
 Allocated Days,مخصص أيام
-Allowances,Allowances
+Allowances,البدلات
 ALM,إدارة الأصول والخصوم
 Amount,المبلغ
 Analytics Dashboard,لوحة التحليلات
@@ -42,28 +43,28 @@ Attendance,الحضور
 Attendance Date,تاريخ الحضور
 Attendance Overview,الحضور نظرة عامة
 Attendance Source,الحضور المصدر
-Attendance Window,Attendance Window
+Attendance Window,الحضور نافذة
 Audit,التدقيق
 Aug 12,أغسطس 12
-Auto Sync Biometric Devices,Auto Sync Biometric Devices
+Auto Sync Biometric Devices,آلي مزامنة بيومتري الأجهزة
 Average Attendance,متوسط الحضور
 Average Late,متوسط متأخر
 Balance Days,الرصيد أيام
 Balance Sheet,الميزانية العمومية
 Bank Unmatched Statement Lines,بنود كشف بنك غير مطابقة
-Basic Salary,Basic Salary
-Behavioral,Behavioral
-Best Day,Best Day
+Basic Salary,أساسي راتب
+Behavioral,سلوكي
+Best Day,أفضل يوم
 Billing & collections,الفوترة والتحصيل
-Biometric,Biometric
-Biometric / Attendance,Biometric / Attendance
-Biometric Device,Biometric Device
-biometric_user_id,biometric_user_id
+Biometric,بيومتري
+Biometric / Attendance,بيومتري / الحضور
+Biometric Device,بيومتري جهاز
+biometric_user_id,بيومتري مستخدم المعرّف
 Bonus,مكافأة
 Bookings & registration,الحجوزات والتسجيل
 BOQ,جدول الكميات
 Branch,الفرع
-Branch is required to post payroll accrual journal.,Branch is required to post payroll accrual journal.
+Branch is required to post payroll accrual journal.,الفرع مطلوب إلى ترحيل رواتب استحقاق قيد يومية.
 Budget & cost control,الميزانية وضبط التكلفة
 Buy,المشتريات
 CAM & recoveries,المصاريف المشتركة والاستردادات
@@ -75,8 +76,8 @@ Cancelled,ملغى
 Candidate Name,اسم مرشح
 Car Rental,تأجير السيارات
 Card Break,قسم
-Carried Forward Days,Carried Forward Days
-Carry Forward Days,Carry Forward Days
+Carried Forward Days,Carried إلى الأمام الأيام
+Carry Forward Days,Carry إلى الأمام الأيام
 Casual Leave,Casual Leave
 Certificate URL,شهادة URL
 Chart,مخطط
@@ -90,12 +91,12 @@ Company,الشركة
 Company & branch,الشركة و فرع
 Company is required,الشركة مطلوب
 Company is required.,الشركة مطلوب
-Company Townhall Meeting,Company Townhall Meeting
+Company Townhall Meeting,الشركة Townhall اجتماع
 Competency Score,كفاءة درجة
 Completed,مكتمل
-Completed Trainings,Completed Trainings
-Completion,Completion
-Completion Score,Completion Score
+Completed Trainings,مكتمل التدريبات
+Completion,إكمال
+Completion Score,إكمال درجة
 Compliance and Notes,امتثال و ملاحظات
 Compliance checks complete,اكتملت فحوصات الامتثال
 Compliance Exceptions,استثناءات الامتثال
@@ -116,7 +117,7 @@ Cost and Artifacts,Cost and Artifacts
 Cost Center,مركز التكلفة
 Country,الدولة
 Create,إنشاء
-Create HR Payroll Company Settings for company {0} before submitting a payroll run.,Create HR Payroll Company Settings for company {0} before submitting a payroll run.
+Create HR Payroll Company Settings for company {0} before submitting a payroll run.,إعدادات أنشئ الموارد البشرية رواتب الشركة لـ شركة {0} قبل submitting رواتب تشغيل.
 Create or review your first **Employee** record from this workspace.,أنشئ أو راجع أول سجل **الموظف** من مساحة العمل هذه.
 Create or review your first **HR Leave Type** record from this workspace.,أنشئ أو راجع أول سجل **نوع الموارد البشرية إجازة** من مساحة العمل هذه.
 Create or review your first **Leave Policy** record from this workspace.,أنشئ أو راجع أول سجل **إجازة سياسة** من مساحة العمل هذه.
@@ -132,15 +133,15 @@ Customer,العميل
 Customer Portal,العميل بوابة
 Dashboard,لوحة معلومات
 Date,التاريخ
-Deduction,Deduction
-Deductions,Deductions
-Default Branch (JE posting),افتراضي الفرع ( JE ترحيل )
+Deduction,استنباط
+Deductions,الخصومات
+Default Branch (JE posting),افتراضي الفرع (JE posting)
 Default cost center,افتراضي التكلفة مركز
 Default Employee Match Field,افتراضي الموظف مطابقة حقل
-Default Punch Grace (Minutes),Default Punch Grace (Minutes)
+Default Punch Grace (Minutes),افتراضي Punch Grace (الدقائق)
 Delete,حذف
 Department,قسم
-Department cannot report to itself.,Department cannot report to itself.
+Department cannot report to itself.,قسم لا يمكن تقرير إلى itself.
 Department Head,رئيس القسم
 Department Name,اسم القسم
 Description,الوصف
@@ -152,12 +153,12 @@ Development Budget,ميزانية التطوير
 Development Project,مشروع تطوير
 Development Project Register,سجل مشاريع التطوير
 Development project register,سجل مشاريع التطوير
-Device IP,Device IP
-Device Name,Device Name
-Device Port,Device Port
-Device Type,Device Type
+Device IP,جهاز IP
+Device Name,اسم جهاز
+Device Port,جهاز المنفذ
+Device Type,نوع جهاز
 Digital Channel,رقمي قناة
-Direct,Direct
+Direct,مباشر
 Docstatus,Docstatus
 Documents & Integration,المستندات والتكامل
 DRAFT,مسودة
@@ -170,9 +171,9 @@ Education,التعليم
 Email,البريد الإلكتروني
 Employee,الموظف
 Employee Appraisal,الموظف تقييم
-Employee belongs to a different branch.,Employee belongs to a different branch.
-Employee belongs to a different company.,Employee belongs to a different company.
-Employee Directory,Employee Directory
+Employee belongs to a different branch.,الموظف ينتمي إلى مختلف فرع.
+Employee belongs to a different company.,الموظف ينتمي إلى مختلف شركة.
+Employee Directory,الموظف دليل
 Employee Match Field,الموظف مطابقة حقل
 Employee Name,اسم الموظف
 Employee not found.,لم يُعثر على الموظف
@@ -184,12 +185,12 @@ Employer Contribution,Employer Contribution
 Employer contributions,Employer contributions
 Employer Contributions Expense (IAS 19),Employer Contributions Expense (IAS 19)
 Enable Employee Self-Service,تفعيل الموظف ذاتي خدمة
-Enable ISO 30414 human capital metrics in HR dashboards,Enable ISO 30414 human capital metrics in HR dashboards
+Enable ISO 30414 human capital metrics in HR dashboards,تفعيل ISO 30414 human رأس مال المقاييس في الموارد البشرية لوحات التحكم
 Enable ISO 30414 Metrics,تفعيل ISO 30414 مقاييس
 End Date,تاريخ النهاية
 End Time,وقت الانتهاء
 End-of-Service Provision (BS),النهاية من خدمة تجهيز (BS)
-Enforce Leave Balance on Approval,Enforce Leave Balance on Approval
+Enforce Leave Balance on Approval,Enforce إجازة الرصيد في موافقة
 Engineering Consulting,الاستشارات الهندسية
 Entitlement Policy,استحقاق سياسة
 EOS,EOS
@@ -226,8 +227,8 @@ Finance Engine,محرك التمويل
 Finance Group,المجموعة المالية
 Finance SoD Blocks,حظر فصل المهام (SoD)
 Finance Workcenter,مركز عمل المالية
-Fiscal Year,Fiscal Year
-Fiscal Year Start Month,Fiscal Year Start Month
+Fiscal Year,مالي السنة
+Fiscal Year Start Month,مالي السنة بدء شهر
 Fixed Assets,الأصول الثابتة
 Form,نموذج
 From,من
@@ -243,17 +244,17 @@ Get started with HR Leave Type,ابدأ بـ نوع الموارد البشري�
 Get started with Leave Policy,ابدأ بـ إجازة سياسة
 Get started with User Branch Access,ابدأ بـ مستخدم الفرع الوصول
 GL Account,حساب GL
-GL mapping (IAS 19 / payroll accrual),GL mapping (IAS 19 / payroll accrual)
-GL Override,GL Override
+GL mapping (IAS 19 / payroll accrual),الأستاذ العام mapping (IAS 19 / رواتب استحقاق)
+GL Override,الأستاذ العام Override
 GL posting date,GL ترحيل التاريخ
 Global Defaults,الإعدادات العامة
 Goals Score,الأهداف درجة
 Governance,الحوكمة
 Governance Overview,نظرة عامة على الحوكمة
-Grace Period (Minutes),Grace Period (Minutes)
+Grace Period (Minutes),Grace الفترة (الدقائق)
 Gratuity (estimated),Gratuity (estimated)
-Gross Pay,Gross Pay
-Gross pay,Gross pay
+Gross Pay,إجمالي سداد
+Gross pay,إجمالي دفع
 Guest,زائر
 Handover & defects (snagging),التسليم والعيوب
 Handover Package,حزمة التسليم
@@ -264,27 +265,27 @@ Hikvision,Hikvision
 Hire,Hire
 Hired,Hired
 Hiring Manager,توظيف مدير
-Hold,Hold
+Hold,معلق
 Home,الرئيسية
 HR,الموارد البشرية
 HR Attendance,الموارد البشرية الحضور
 HR Attendance Register,سجل الموارد البشرية الحضور
 HR Attendance Summary,ملخص الموارد البشرية الحضور
-HR Biometric Device,HR Biometric Device
-HR Biometric Device Register,HR Biometric Device Register
-HR Biometric Punch Log,HR Biometric Punch Log
-HR Biometric Punch Log Register,HR Biometric Punch Log Register
+HR Biometric Device,الموارد البشرية بيومتري جهاز
+HR Biometric Device Register,سجل الموارد البشرية بيومتري جهاز
+HR Biometric Punch Log,سجل الموارد البشرية بيومتري Punch
+HR Biometric Punch Log Register,سجل سجل الموارد البشرية بيومتري Punch
 HR Dashboard,لوحة الموارد البشرية
 HR Department,الموارد البشرية قسم
 HR Department Register,سجل الموارد البشرية قسم
 HR Employee,الموارد البشرية الموظف
 HR Employee Appraisal,الموارد البشرية الموظف تقييم
 HR Employee Appraisal Register,سجل الموارد البشرية الموظف تقييم
-HR End of Service Settlement,HR End of Service Settlement
+HR End of Service Settlement,الموارد البشرية النهاية من Service Settlement
 HR Expense Claim,الموارد البشرية المصروف مطالبة
-HR Headcount,HR Headcount
+HR Headcount,الموارد البشرية Headcount
 HR Interview,الموارد البشرية مقابلة
-HR Job Applicant,HR Job Applicant
+HR Job Applicant,الموارد البشرية وظيفة Applicant
 HR Leave Application,الموارد البشرية إجازة تطبيق
 HR Leave Application Summary,ملخص الموارد البشرية إجازة تطبيق
 HR Leave Balance,الموارد البشرية إجازة الرصيد
@@ -296,20 +297,20 @@ HR Payroll Entry,الموارد البشرية رواتب قيد
 HR Payroll Register,سجل الموارد البشرية رواتب
 HR Payroll Run,الموارد البشرية رواتب تشغيل
 HR Payroll Run Line,الموارد البشرية رواتب تشغيل خط
-HR Payroll Statutory Deductions Register,HR Payroll Statutory Deductions Register
+HR Payroll Statutory Deductions Register,سجل الموارد البشرية رواتب Statutory الخصومات
 HR Payroll Summary,ملخص الموارد البشرية رواتب
 HR Recruitment Pipeline,الموارد البشرية توظيف مسار
 HR Recruitment Request,الموارد البشرية توظيف طلب
-HR Salary Advance,HR Salary Advance
-HR Salary Slip,HR Salary Slip
-HR Salary Slip Line,HR Salary Slip Line
-HR Salary Slip Register,HR Salary Slip Register
+HR Salary Advance,الموارد البشرية راتب Advance
+HR Salary Slip,الموارد البشرية راتب Slip
+HR Salary Slip Line,الموارد البشرية راتب Slip خط
+HR Salary Slip Register,سجل الموارد البشرية راتب Slip
 HR Settings,إعدادات الموارد البشرية
 HR Shift Type,نوع الموارد البشرية وردية
 HR Training Record,الموارد البشرية تدريب سجل
 HR Training Summary,ملخص الموارد البشرية تدريب
 HR User,الموارد البشرية مستخدم
-Human Resources Workcenter,Human Resources Workcenter
+Human Resources Workcenter,Human موارد مركز العمل
 IFRS 16 Liability,التزام الإيجار IFRS 16
 Import,استيراد
 IN,في
@@ -317,7 +318,7 @@ In Progress,قيد التنفيذ
 In Review,في مراجعة
 Industry Solutions,حلول القطاعات
 Insights,رؤى وتحليلات
-"Insufficient leave balance. Available: {0}, Requested: {1}","Insufficient leave balance. Available: {0}, Requested: {1}"
+"Insufficient leave balance. Available: {0}, Requested: {1}","Insufficient إجازة رصيد. متاح: {0}, مطلوب: {1}"
 International HR Standards,دولي الموارد البشرية معايير
 Interview,مقابلة
 Interview Date,تاريخ مقابلة
@@ -336,6 +337,7 @@ Job Role,وظيفة الدور
 joined the organization,joined the organization
 Journal Entry,قيد يومية
 Jump to the **Analytics Dashboard** page.,انتقل إلى صفحة **لوحة التحليلات**.
+Jump to the **Employee Directory** page.,انتقل إلى صفحة **الموظف دليل**.
 Jump to the **Employee Self-Service** page.,انتقل إلى صفحة **الموظف ذاتي خدمة**.
 Jump to the **Executive Dashboard** page.,انتقل إلى صفحة **لوحة المدير التنفيذية**.
 Jump to the **HR Dashboard** page.,انتقل إلى صفحة **لوحة الموارد البشرية**.
@@ -347,8 +349,8 @@ Land & project charter,الأرض وميثاق المشروع
 Land Parcel,قطعة أرض
 Language,اللغة
 Last 7 Days,آخر 7 أيام
-Last basic salary (monthly),Last basic salary (monthly)
-Last basic salary is required.,Last basic salary is required.
+Last basic salary (monthly),آخر أساسي راتب (شهري)
+Last basic salary is required.,آخر أساسي راتب مطلوب
 Last Month,الشهر الماضي
 Last Sync,آخر مزامنة
 Last Week,الأسبوع الماضي
@@ -363,7 +365,7 @@ Leave Balance,إجازة الرصيد
 "Leave balance already exists for this employee, leave type and year.","إجازة الرصيد موجود بالفعل لـ هذا موظف, إجازة النوع و سنة."
 Leave Management,إجازة إدارة
 Leave Type,نوع إجازة
-Leave Window,Leave Window
+Leave Window,إجازة نافذة
 Lines,البنود
 List,قائمة
 Location,الموقع
@@ -375,30 +377,30 @@ Management Agreement,اتفاقية إدارة
 Manual,يدوي
 Manufacturing,التصنيع
 Maternity Leave,ولادة إجازة
-Max Days Per Year,Max Days Per Year
+Max Days Per Year,الحد الأقصى الأيام لكل السنة
 Meals,Meals
 Meets Expectations,Meets Expectations
 Menu,القائمة
 Mobile,الجوال
-Monthly recovery cap,Monthly recovery cap
+Monthly recovery cap,شهري استرداد حد أقصى
 More,المزيد
 Mortgage Finance,التمويل العقاري
 My work,عملي
 Name,الاسم
 Needs Improvement,Needs Improvement
-Net Pay,Net Pay
-Net pay,Net pay
-Net Result,Net Result
+Net Pay,Net سداد
+Net pay,Net سداد
+Net Result,Net النتيجة
 New,جديد
 New Joinees,New Joinees
 New Leave Policy,جديد إجازة سياسة
 New Leave Request,جديد إجازة طلب
 Night Shift,ليل وردية
-No active employees match {0}. Create Employee records or sync from Healthcare Practitioners.,No active employees match {0}. Create Employee records or sync from Healthcare Practitioners.
-No branch access for the current view scope.,No branch access for the current view scope.
+No active employees match {0}. Create Employee records or sync from Healthcare Practitioners.,لا نشط الموظفون مطابقة {0}. أنشئ الموظف السجلات أو مزامنة من Healthcare Practitioners.
+No branch access for the current view scope.,لا فرع وصول لـ حالي عرض نطاق.
 No data,لا بيانات
-No employees in {0}. {1} employee(s) exist in other branches of {2} — switch to «All branches» in the top bar.,No employees in {0}. {1} employee(s) exist in other branches of {2} — switch to «All branches» in the top bar.
-No Present/Remote attendance found for this employee in the pay period. Enable Skip attendance gate only if authorised.,No Present/Remote attendance found for this employee in the pay period. Enable Skip attendance gate only if authorised.
+No employees in {0}. {1} employee(s) exist in other branches of {2} — switch to «All branches» in the top bar.,لا الموظفون في {0}. {1} employee(s) exist في أخرى الفروع من « الكل الفروع » — switch إلى « الكل الفروع » في أعلى bar.
+No Present/Remote attendance found for this employee in the pay period. Enable Skip attendance gate only if authorised.,لا حاضر/عن بُعد حضور وُجد لـ هذا موظف في دفع فترة. تفعيل تخطي حضور gate فقط إذا authorised.
 None,لا شيء
 Notes,ملاحظات
 Notifications,الإشعارات
@@ -413,19 +415,20 @@ Omnexa Sales Settings,إعدادات مبيعات Omnexa
 Omnexa Settings,إعدادات Omnexa
 Omnexa Stock Settings,إعدادات مخزون Omnexa
 On Leave,في إجازة
-Ongoing Trainings,Ongoing Trainings
-Only HR staff can approve leave.,Only HR staff can approve leave.
-Only HR staff can approve or reject leave.,Only HR staff can approve or reject leave.
-Only HR staff can reject leave.,Only HR staff can reject leave.
+Ongoing Trainings,Ongoing التدريبات
+Only HR staff can approve leave.,فقط الموارد البشرية الموظفون يمكن اعتماد إجازة.
+Only HR staff can approve or reject leave.,فقط الموارد البشرية الموظفون يمكن اعتماد أو رفض إجازة.
+Only HR staff can reject leave.,فقط الموارد البشرية الموظفون يمكن رفض إجازة.
 Only submitted applications can be approved.,فقط مُرسل تطبيقات يمكن يكون معتمد.
 Only submitted applications can be rejected.,فقط مُرسل تطبيقات يمكن يكون مرفوض.
 Open,مفتوح
 Open Analytics Dashboard,لوحة فتح التحليلات
+Open Employee Directory,فتح الموظف دليل
 Open Employee Self-Service,فتح الموظف ذاتي خدمة
 Open Executive Dashboard,لوحة فتح تنفيذي
 Open HR Dashboard,لوحة فتح الموارد البشرية
 Open Operations Desk,فتح عمليات المكتب
-Open Positions,Open Positions
+Open Positions,فتح المناصب
 Open report Compliance Exceptions Dashboard,فتح تقرير لوحة استثناءات الامتثال
 Operating Scenarios,سيناريوهات التشغيل
 Operational Risk,المخاطر التشغيلية
@@ -439,6 +442,7 @@ Overview,نظرة عامة
 Owner,المالك
 Owner reporting & trust accounting,تقارير الملاك والحسابات الائتمانية
 Owner Statement,كشف حساب المالك
+Owning business activity (org scope).,Owning أعمال نشاط (منظمة نطاق).
 Page,صفحة
 Paid,مدفوع
 Parent Department,أب قسم
@@ -446,16 +450,16 @@ Pay period,سداد فترة
 Payment Entry,سند قبض/صرف
 Payment Plan Item,بند خطة السداد
 Payment Reference,السداد المرجع
-Payroll accrual — period {0} to {1},Payroll accrual — period {0} to {1}
+Payroll accrual — period {0} to {1},رواتب استحقاق — فترة {0} إلى {1}
 Payroll Entry,رواتب قيد
-Payroll Liability (net + deductions payable),Payroll Liability (net + deductions payable)
+Payroll Liability (net + deductions payable),رواتب التزام (صافي + الخصومات دائن)
 Payroll linkage,Payroll linkage
 Payroll Month,رواتب شهر
 Payroll Period,رواتب الفترة
 Payroll period,رواتب فترة
 Payroll Run,رواتب تشغيل
 Payroll Settings,إعدادات رواتب
-Payroll Tax / Statutory Payable,Payroll Tax / Statutory Payable
+Payroll Tax / Statutory Payable,رواتب ضريبة / Statutory دائن
 PENDING,قيد الانتظار
 Pending,قيد الانتظار
 Pending Days,قيد الانتظار أيام
@@ -466,7 +470,7 @@ Period End cannot be before Period Start.,الفترة النهاية لا يم�
 Period Start,الفترة بدء
 Permit Milestone,معلم التصريح
 Planned,مخطط
-Planning,Planning
+Planning,تخطيط
 Platform & Administration,المنصة والإدارة
 PMC Lease Liability Schedule,جدول التزام الإيجار IFRS 16
 PMC Leasing Mandate,تفويض تأجير
@@ -498,12 +502,12 @@ Property Management,إدارة العقارات
 Property Sales Booking Register,سجل حجوزات البيع
 Property Sales Lead,عميل مبيعات عقارية
 Provider,المزود
-Punch Datetime,Punch Datetime
+Punch Datetime,Punch التاريخ والوقت
 Punch Type,Punch Type
 Purchase Invoice,فاتورة شراء
 Purchase Register,سجل المشتريات
-Rating Band,Rating Band
-Raw User ID,Raw User ID
+Rating Band,التقييم نطاق
+Raw User ID,Raw مستخدم المعرّف
 RE BOQ,جدول كميات التطوير
 RE Development,التطوير العقاري
 RE Handover Package,حزمة التسليم
@@ -548,8 +552,8 @@ Resume,استئناف
 "Return here for shortcuts, charts, and lists for **HR**.",ارجع هنا للاختصارات والمخططات والقوائم لـ **الموارد البشرية**.
 Review Period,مراجعة الفترة
 Row {0}: Salary Slip company mismatch.,Row {0}: Salary Slip company mismatch.
-Row {0}: Salary Slip must be submitted.,Row {0}: Salary Slip must be submitted.
-Row {0}: Salary Slip not found.,Row {0}: Salary Slip not found.
+Row {0}: Salary Slip must be submitted.,يجب أن صف {0}: راتب Slip يكون مُرسل.
+Row {0}: Salary Slip not found.,لم يُعثر على صف {0}: راتب Slip
 Salary & Cash Benefits Expense,راتب و نقدي مزايا المصروف
 Salary Advance,Salary Advance
 Salary Advance Clearing,Salary Advance Clearing
@@ -569,10 +573,10 @@ Save,حفظ
 Schedule,جدولة
 Schedule and Outcome,جدولة و نتيجة
 Scheduled,مجدول
-Scheduled Trainings,Scheduled Trainings
+Scheduled Trainings,مجدول التدريبات
 Scheme,مخطط
 Score,درجة
-Scores,Scores
+Scores,الدرجات
 Screening,فحص
 Search or type a command,ابحث أو اكتب أمرًا
 Search or type a command ({0}),ابحث أو اكتب أمرًا ({0})
@@ -584,8 +588,8 @@ Services,الخدمات
 Settings,الإعدادات
 Shift Name,اسم وردية
 Shortcut,اختصار
-Sick Leave,Sick Leave
-Skip attendance gate,Skip attendance gate
+Sick Leave,Sick إجازة
+Skip attendance gate,تخطي حضور gate
 SME Microfinance,التمويل متناهي الصغر
 SME Retail Finance,تمويل المنشآت والتجزئة
 Source,المصدر
@@ -598,18 +602,18 @@ Submit,إرسال
 Submitted,مُرسل
 submitted a leave request,مُرسل a إجازة طلب
 Supplier,المورد
-Supplies,Supplies
+Supplies,المستلزمات
 Supporting Attachment,مرفق داعم
 Sync Interval (Minutes),مزامنة فترة (دقائق)
 System Manager,مدير النظام
-Target Hire Date,Target Hire Date
+Target Hire Date,هدف Hire التاريخ
 Task List,قائمة المهام
 Taxable (employee),Taxable (employee)
 Technical,Technical
 Tenant (Customer),المستأجر (العميل)
-Termination cannot be before joining.,Termination cannot be before joining.
+Termination cannot be before joining.,إنهاء خدمة لا يمكن يكون قبل joining.
 Termination Date,تاريخ إنهاء
-the current scope,the current scope
+the current scope,حالي نطاق
 This Month,هذا الشهر
 this month,هذا شهر
 This Week,هذا الأسبوع
@@ -622,19 +626,19 @@ Tomorrow,غدًا
 Total,الإجمالي
 Total Cost,الإجمالي التكلفة
 Total Days,الإجمالي أيام
-Total deductions,Total deductions
+Total deductions,الإجمالي الخصومات
 Total Employees,الإجمالي موظفون
-Total Participants,Total Participants
-Total payroll expense must be greater than zero.,Total payroll expense must be greater than zero.
+Total Participants,الإجمالي المشاركون
+Total payroll expense must be greater than zero.,يجب أن الإجمالي رواتب مصروف يكون أكبر من من صفر.
 Total Records,الإجمالي سجلات
-Total Working Days,Total Working Days
-Totals,Totals
+Total Working Days,الإجمالي Working الأيام
+Totals,الإجماليات
 Tourism,السياحة
 Trading,التجارة
 Trading & Manufacturing,التجارة والتصنيع
 Training,تدريب
 Training Title,تدريب العنوان
-Training: Leadership Skills,Training: Leadership Skills
+Training: Leadership Skills,تدريب: Leadership المهارات
 Transport,نقل
 Travel,Travel
 Trial Balance,ميزان المراجعة
@@ -655,17 +659,17 @@ Vehicle Finance,تمويل المركبات
 Verify,تحقق
 Warehouse,المستودع
 "Welcome back, {0}","Welcome back, {0}"
-Withdrawn,Withdrawn
+Withdrawn,مسحوب
 Working Hours,Working Hours
-Working Hours Threshold,Working Hours Threshold
+Working Hours Threshold,Working الساعات عتبة
 Workspace,مساحة العمل
 Workspaces,مساحات العمل
 Yesterday,أمس
 You are ready to work in Core ERP.,أنت جاهز للعمل في ERP الأساسي.
-You can only manage your own leave applications.,You can only manage your own leave applications.
-You can only submit your own leave application.,You can only submit your own leave application.
+You can only manage your own leave applications.,أنت يمكن فقط إدارة خاصتك own إجازة التطبيقات.
+You can only submit your own leave application.,أنت يمكن فقط إرسال خاصتك own إجازة تطبيق.
 ZKTeco,ZKTeco
-{0}: GL Account belongs to another company.,{0}: GL Account belongs to another company.
+{0}: GL Account belongs to another company.,{0}: GL حساب ينتمي إلى آخر الشركة.
 ✅ Handover,✅ التسليم
 🎯 CRM,🎯 إدارة العملاء
 🏗️ Projects,🏗️ المشاريع
