@@ -26,7 +26,7 @@ _FORBIDDEN_HR_LINKS = frozenset(
 		"Purchase Invoice",
 		"Payment Entry",
 		"Journal Entry",
-		"GL Account",
+		"Chart of Account",
 		"Cost Center",
 		"Company",
 		"Branch",

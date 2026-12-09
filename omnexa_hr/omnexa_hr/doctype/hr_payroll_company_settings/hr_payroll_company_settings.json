@@ -78,13 +78,13 @@
    "fieldname": "salary_expense_account",
    "fieldtype": "Link",
    "label": "Salary & Cash Benefits Expense",
-   "options": "GL Account"
+   "options": "Chart of Account"
   },
   {
    "fieldname": "employer_benefits_expense_account",
    "fieldtype": "Link",
    "label": "Employer Contributions Expense (IAS 19)",
-   "options": "GL Account"
+   "options": "Chart of Account"
   },
   {
    "fieldname": "column_break_gl_1",
@@ -94,25 +94,25 @@
    "fieldname": "payroll_liability_account",
    "fieldtype": "Link",
    "label": "Payroll Liability (net + deductions payable)",
-   "options": "GL Account"
+   "options": "Chart of Account"
   },
   {
    "fieldname": "payroll_tax_payable_account",
    "fieldtype": "Link",
    "label": "Payroll Tax / Statutory Payable",
-   "options": "GL Account"
+   "options": "Chart of Account"
   },
   {
    "fieldname": "salary_advance_clearing_account",
    "fieldtype": "Link",
    "label": "Salary Advance Clearing",
-   "options": "GL Account"
+   "options": "Chart of Account"
   },
   {
    "fieldname": "eos_provision_account",
    "fieldtype": "Link",
    "label": "End-of-Service Provision (BS)",
-   "options": "GL Account"
+   "options": "Chart of Account"
   },
   {
    "fieldname": "notes_section",

@@ -19,7 +19,7 @@
     {"fieldname": "amount", "fieldtype": "Currency", "in_list_view": 1, "label": "Amount", "reqd": 1},
     {"fieldname": "column_break_1", "fieldtype": "Column Break"},
     {"fieldname": "is_taxable", "fieldtype": "Check", "label": "Taxable (employee)", "default": "1"},
-    {"fieldname": "gl_account_override", "fieldtype": "Link", "label": "GL Override", "options": "GL Account"},
+    {"fieldname": "gl_account_override", "fieldtype": "Link", "label": "GL Override", "options": "Chart of Account"},
     {"fieldname": "remarks", "fieldtype": "Small Text", "label": "Remarks"}
   ],
   "istable": 1,

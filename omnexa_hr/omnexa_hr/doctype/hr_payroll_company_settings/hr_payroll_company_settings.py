@@ -19,9 +19,9 @@ class HRPayrollCompanySettings(Document):
 			acc = self.get(fname)
 			if not acc:
 				continue
-			cc = frappe.db.get_value("GL Account", acc, "company")
+			cc = frappe.db.get_value("Chart of Account", acc, "company")
 			if cc and cc != self.company:
 				frappe.throw(
 					_("{0}: GL Account belongs to another company.").format(_(fname)),
-					title=_("GL Account"),
+					title=_("Chart of Account"),
 				)
