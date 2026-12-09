@@ -2,9 +2,13 @@ import frappe
 from frappe import _
 from frappe.model.document import Document
 from frappe.utils import flt
+from omnexa_accounting.utils.enterprise_codes import ensure_invoice_name, ensure_simple_doc_name
 
 
 class HRAttendance(Document):
+
+	def autoname(self):
+		ensure_invoice_name(self, prefix="ATT-", date_field="attendance_date", digits=5)
 	def validate(self):
 		self._sync_from_employee()
 		self._validate_employee_company()

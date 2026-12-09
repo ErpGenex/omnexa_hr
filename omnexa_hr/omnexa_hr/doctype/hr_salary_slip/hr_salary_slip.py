@@ -8,9 +8,13 @@ from omnexa_accounting.utils.branch import validate_branch_company
 
 from omnexa_hr.omnexa_hr.payroll.attendance_gate import validate_attendance_for_salary_slip
 from omnexa_hr.omnexa_hr.payroll.engine import recompute_salary_slip_totals
+from omnexa_accounting.utils.enterprise_codes import ensure_invoice_name, ensure_simple_doc_name
 
 
 class HRSalarySlip(Document):
+
+	def autoname(self):
+		ensure_invoice_name(self, prefix="SLIP-", date_field="posting_date", digits=5)
 	def validate(self):
 		if self.employee:
 			emp_co = frappe.db.get_value("Employee", self.employee, "company")

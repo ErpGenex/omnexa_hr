@@ -9,9 +9,13 @@ from frappe.utils import flt, getdate
 from omnexa_accounting.utils.branch import validate_branch_company
 
 from omnexa_hr.omnexa_hr.payroll.eos import compute_gratuity
+from omnexa_accounting.utils.enterprise_codes import ensure_invoice_name, ensure_simple_doc_name
 
 
 class HREndofServiceSettlement(Document):
+
+	def autoname(self):
+		ensure_invoice_name(self, prefix="EOS-", date_field="termination_date", digits=5)
 	def validate(self):
 		validate_branch_company(self)
 		if self.employee:
