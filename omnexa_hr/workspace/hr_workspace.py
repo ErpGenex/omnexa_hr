@@ -82,6 +82,7 @@ WORKSPACE_SECTIONS: list[tuple[str, list[WorkspaceLink]]] = [
 		[
 			("Page", "employee-directory", "Employee Directory"),
 			("DocType", "Employee", "Employee"),
+			("DocType", "HR Designation", "Designation"),
 			("DocType", "HR Department", "Department"),
 			("DocType", "HR Shift Type", "Shift Type"),
 		],
@@ -91,6 +92,7 @@ WORKSPACE_SECTIONS: list[tuple[str, list[WorkspaceLink]]] = [
 		[
 			("DocType", "HR Recruitment Request", "Recruitment Request"),
 			("DocType", "HR Job Applicant", "Job Applicant"),
+			("DocType", "HR Job Offer", "Job Offer"),
 			("DocType", "HR Interview", "Interview"),
 		],
 	),
@@ -124,6 +126,7 @@ WORKSPACE_SECTIONS: list[tuple[str, list[WorkspaceLink]]] = [
 			("DocType", "HR Salary Slip", "Salary Slip"),
 			("DocType", "HR Payroll Entry", "Payroll Entry"),
 			("DocType", "HR Salary Advance", "Salary Advance"),
+			("DocType", "HR Employee Benefit", "Employee Benefit"),
 			("DocType", "HR End of Service Settlement", "End of Service"),
 		],
 	),
