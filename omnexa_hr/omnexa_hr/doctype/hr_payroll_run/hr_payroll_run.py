@@ -40,3 +40,13 @@ class HRPayrollRun(Document):
 		je = create_payroll_accrual_journal(self)
 		if je:
 			self.db_set("accrual_journal_entry", je, update_modified=False)
+
+	def on_cancel(self):
+		je_name = self.accrual_journal_entry
+		if not je_name or not frappe.db.exists("Journal Entry", je_name):
+			return
+		je = frappe.get_doc("Journal Entry", je_name)
+		if je.docstatus == 1:
+			je.cancel()
+		elif je.docstatus == 0:
+			je.delete()
