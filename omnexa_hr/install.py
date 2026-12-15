@@ -4,6 +4,35 @@
 import frappe
 from frappe.custom.doctype.custom_field.custom_field import create_custom_fields
 
+
+def _drop_standard_field_collisions(custom_fields):
+	"""Drop custom-field definitions whose fieldname already exists as a
+	STANDARD (non-Custom-Field) field on the target DocType — inserting them
+	fails validation with 'field already exists'. Existing Custom Fields are
+	kept so update=True can still refresh them."""
+	out = {}
+	for doctype, fields in (custom_fields or {}).items():
+		if isinstance(fields, dict):
+			fields = [fields]
+		meta = frappe.get_meta(doctype)
+		kept = []
+		for df in fields:
+			fn = df.get("fieldname")
+			if (
+				fn
+				and meta.get_field(fn)
+				and not frappe.db.exists("Custom Field", {"dt": doctype, "fieldname": fn})
+			):
+				continue
+			kept.append(df)
+		if kept:
+			out[doctype] = kept
+	return out
+
+
+def _create_custom_fields(custom_fields, update=True, **kwargs):
+	return create_custom_fields(_drop_standard_field_collisions(custom_fields), update=update, **kwargs)
+
 from omnexa_core.omnexa_core.branch_access import get_default_branch
 
 SUPPORTED_FRAPPE_MAJOR = 15
@@ -235,6 +264,6 @@ def ensure_hr_custom_fields():
 				)
 
 		if custom_fields_map:
-			create_custom_fields(custom_fields_map, update=False)
+			_create_custom_fields(custom_fields_map, update=False)
 	except Exception:
 		frappe.log_error(frappe.get_traceback(), "Omnexa HR: ensure_hr_custom_fields")
