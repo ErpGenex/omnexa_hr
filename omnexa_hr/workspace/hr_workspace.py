@@ -183,7 +183,9 @@ def _build_link_rows() -> list[dict]:
 				"is_query_report": 1 if link_type == "Report" else 0,
 			}
 			if link_type == "Report":
-				row["report_ref_doctype"] = frappe.db.get_value("Report", link_to, "ref_doctype")
+				ref = frappe.db.get_value("Report", link_to, "ref_doctype")
+				if ref and frappe.db.exists("DocType", ref):
+					row["report_ref_doctype"] = ref
 			rows.append(row)
 	return rows
 
